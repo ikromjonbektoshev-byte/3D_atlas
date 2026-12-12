@@ -1,0 +1,6 @@
+{
+  "name": "VertexAtlas",
+  "description": "Interactive 3D scientific atlas featuring 24 multi-part models across physics, mathematics, chemistry, and earth and life science with individual 3D part inspection, drawing annotations, and theme-synced environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
